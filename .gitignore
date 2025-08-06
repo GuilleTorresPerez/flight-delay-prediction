@@ -1,0 +1,22 @@
+# Ignorar datos pesados y sensibles
+data/
+!data/carriers.csv  # <- si este es pequeñito y útil para reproducir algo
+
+# Ignorar entorno virtual
+venv/
+
+# Archivos temporales y cachés
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Archivos binarios y de sistema
+*.jar
+*.zip
+*.mode
+.DS_Store
+Thumbs.db
+
+*.odt
+
+
